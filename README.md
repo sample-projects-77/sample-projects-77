@@ -13,7 +13,7 @@
 
 ![](https://komarev.com/ghpvc/?username=sample-projects-77&style=for-the-badge&color=0e75b6)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Danyal_Ahmed-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/danyal-415340230)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Danyal_Ahmed-0A66C2?style=for-the-badge&logo=linkedin)]([https://linkedin.com/in/danyal-415340230](https://www.linkedin.com/in/danyal-ahmed-415340230?utm_source=share_via&utm_content=profile&utm_medium=member_ios))
 
 [![Gmail](https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail)](mailto:danyalahmed0717@gmail.com)
 
